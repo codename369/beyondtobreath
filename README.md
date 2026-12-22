@@ -103,6 +103,7 @@ Settings aren't part of a backup.
 
 ## Install
 
+### Option 1: download the APK
 1. On your phone, open the [latest release](../../releases/latest) and download
    the `.apk` file.
 2. Open the downloaded file. If Android asks, allow installing apps from your
@@ -111,7 +112,40 @@ Settings aren't part of a backup.
    work; on Android 12+ it also asks for *Alarms & reminders* access so the daily
    reminder fires on time.
 
+### Option 2: install with Obtainium
+[Obtainium](https://obtainium.imranr.dev/) installs and updates apps straight from their GitHub releases, so you get new versions without checking this page. Get it from its
+[website](https://obtainium.imranr.dev/) or its [GitHub
+page](https://github.com/ImranR98/Obtainium).
+
+1. Open Obtainium and tap **Add App**.
+2. Paste `https://github.com/codename369/beyondtobreath`.
+3. Tap **Add**, then **Install**.
+
+Obtainium is a separate project and is not made by
+BeyondtoBreath.
+
 **Requirements:** Android 7.0 (API 24) or newer.
+
+## Verify your download
+
+Every release is signed with the same key. You can check that
+the app you installed was signed by it, using
+[AppVerifier](https://github.com/soupslurpr/AppVerifier), a free
+open-source app. This works for both install options above.
+
+The package name and SHA-256 hash of the signing certificate:
+
+```
+com.beyondtobreath.app
+17:3B:17:BD:7C:62:1F:C5:97:72:64:C0:57:58:BD:88:97:CA:68:6D:06:DF:8F:75:66:8C:50:48:56:2B:66:B7
+```
+1. Install AppVerifier. See its [page](https://github.com/soupslurpr/AppVerifier) for where to get it.
+2. Open it and choose **BeyondtoBreath** from the list of
+installed apps. You can also pick the downloaded APK before you
+install it.
+3. Compare the hash it shows with the one above. If they are the
+same, the app was signed by the BeyondtoBreath developer. If
+they differ, uninstall the app.
 
 ### Updating
 
