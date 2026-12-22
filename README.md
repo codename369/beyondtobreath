@@ -77,8 +77,7 @@ You choose what you want to hear, per pattern, on the Prepare screen:
 ### Retention, without shortcuts
 
 On the retention screen the pause, stop and close buttons are hidden, and
-backgrounding the app doesn't pause the hold — the point is a hold you can't
-quietly abandon. There is no time limit; you tap when you're ready.
+backgrounding the app doesn't pause the hold — the point is you can't press one by accident. There is no time limit; you tap when you're ready.
 
 ### History and progress
 
