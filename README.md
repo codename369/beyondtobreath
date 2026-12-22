@@ -154,6 +154,8 @@ one, and your history and settings stay. **Later** hides the prompt for three da
 **Skip this version** silences it for that version only. You can also check by hand
 at any time under **Settings → Version**.
 
+Or you can update with Obtainium, check above.
+
 ---
 
 ## Privacy
