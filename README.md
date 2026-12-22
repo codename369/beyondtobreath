@@ -1,4 +1,4 @@
-# <img src="beyondtobreath-icon-512.png" alt="BeyondtoBreath icon" width="64" align="center"> BeyondtoBreath
+# <img src="beyondtobreath-icon-transparent-512.png" alt="BeyondtoBreath icon" width="64" align=""> BeyondtoBreath
 
 A guided breathwork app for Android. It leads you through rounds of deep
 beyond breaths, breath holds and recovery breaths, times everything for you, and
